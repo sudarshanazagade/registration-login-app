@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <main class="auth-container">
+      <section class="card">
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="number" id="age" placeholder="Age" required />
+          <input type="tel" id="phone" placeholder="Phone" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <textarea
+            id="address"
+            placeholder="Address"
+            rows="3"
+            required
+          ></textarea>
+          <input type="text" id="pincode" placeholder="Pincode" required />
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+
+          <div id="strength"></div>
+          <p id="msg"></p>
+
+          <button type="submit" class="btn primary">Register</button>
+        </form>
+
+        <p class="switch">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </p>
+      </section>
+    </main>
+
+    <script src="js/register.js"></script>
+  </body>
+</html>
